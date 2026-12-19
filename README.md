@@ -8,7 +8,7 @@
 ---
 
 ## 💫 About Me:
-- 🌐 Portfolio: [mukarram-portfolio.vercel.app](https://mukarram-portfolio.vercel.app/)  
+- 🌐 Portfolio: [mukarram-portfolio.vercel.app](https://mukarramportfolio.dev/)  
 - 👨‍💻 All of my projects: [github.com/MukarramNawaz](https://github.com/MukarramNawaz?tab=repositories)  
 - 📫 Reach me: **mukarram.nawaz17@gmail.com**  
 - ⚡ Fun fact: **I love building things from scratch 🚀**
